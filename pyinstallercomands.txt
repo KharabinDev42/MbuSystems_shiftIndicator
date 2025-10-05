@@ -1,0 +1,3 @@
+﻿pyisbntaller 
+
+pyinstaller --onefile --noconsole --icon MajLockOverlay.ico --name MajLockOverlay MbuSystemsShift_Indicator.py
